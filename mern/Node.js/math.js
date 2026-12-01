@@ -1,19 +1,18 @@
-const sum=(a,b) => a+b;
-const mul=(a,b) => a*b;// these are function
-const g=9.8;
-const PI=3.14;
-// module.exports ="hello";// if nothing is there empty objecty will be printed
+// const sum=(a,b) => a+b;
+// const mul=(a,b) => a*b;// these are function
+// const g=9.8;
+// const PI=3.14;
 
-/* --------------------------- */
-// for exporting above values
-let obj ={
-    sum:sum, 
-    mul: mul, 
-    g:g,
-    PI:PI,
-}; 
+// /* --------------------------- */
+// // for exporting above values
+// let obj ={
+//     sum:sum, 
+//     mul: mul, 
+//     g:g,
+//     PI:PI,
+// }; 
 
-module.exports =obj;
+// module.exports =obj;
 /* ---------------------------------- */
 
 // module.exports.sum = (a, b) => a + b;
@@ -44,4 +43,16 @@ module.exports =obj;
 //     PI: PI,
 //     g: g,
 // }
+
+
+
+
+
+
+
+/* for import example  */
+ const s = (a,b)=>a+b;
+ export {s};
+
+
 

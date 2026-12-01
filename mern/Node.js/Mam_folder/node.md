@@ -126,8 +126,10 @@ app.use((req, res, next) => {
     next();
 });
 
+------------------------------------
 
-
+all type of request ko listens and callback is executed wheneever anytype of request 
+ 
 
 
 
