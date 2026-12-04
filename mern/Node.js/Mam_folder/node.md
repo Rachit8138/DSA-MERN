@@ -134,3 +134,66 @@ all type of request ko listens and callback is executed wheneever anytype of req
 
 
 
+if you are sending request with hopssotch
+localhost wata url you cannot send to hopscottch by default -> you need to download to extension
+https://github.com/hoppscotch/hoppscotch/discussions/20510
+
+
+
+download the extension and when you try to run localhost:3000 in browswer it will give request received
+
+even when you try on hoppscotch.io -> request received int the terminal 
+
+app.use-> listen garera track request
+
+express creates req and res by default and send them 
+
+Sending a response 
+
+Request and response 
+req and res
+
+http request is text based request 
+express request converts it into object which is called parsing 
+![alt text](image-11.png)
+
+res.send()-> sends the http response
+ when you type in local browswer or hop you will get the res message 
+ express js object converts into json representation 
+ you can even senet html code
+
+
+
+![alt text](image-9.png)
+routing is a prcoessof selecting a path for traffic in a network or between or across multiple networks 
+![alt text](image-10.png) 
+
+for different routes we will have different responses 
+
+you can only have one response 
+
+if you have sometihgn out of the path 
+// app.get("*", (req, res) => {
+//     res.send("this path is not exist");
+// })
+
+you can even use app.post -> get request will you give you all depends on type of request you are sending 
+
+![alt text](image-12.png)
+
+Query strings 
+the search will be in this manner 
+
+
+express, 4 baisc uses 
+req-listen, req parse, route and send suitable responses
+
+http://localhost:3000/search?q=apple
+
+![alt text](image-13.png)
+
+
+
+
+EJS 
+![alt text](image-14.png)
