@@ -42,3 +42,4 @@ prototupe containes all the methods and funions whixh is common for all elements
  object prototype template object methods and properties stored, which different object of smae type like string array,  use and no need to make their own 
 
 ![alt text](image-9.png)
+![alt text](image-10.png)
